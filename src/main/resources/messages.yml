@@ -1,0 +1,22 @@
+# ============================================================================
+#  Voice-Challenge - Alle Texte des Plugins
+# ----------------------------------------------------------------------------
+#  - Farbcodes: klassisch (&7, &a, &8, &c, ...) und Hex (&#d7d7d7).
+#  - {badge} wird durch den "badge"-Eintrag unten ersetzt. Du kannst {badge}
+#    in jeder Nachricht verschieben oder entfernen.
+#  - Nach Aenderungen: Server neu starten.
+#  - Stil: {badge}&7grauer Text &aWichtiges in Gruen&8.
+#    (Fehler/Deaktiviertes: &cRot)
+#  - Die Hotbar-Zeile gehoert dem Timer, deshalb kommt alles in den Chat.
+# ============================================================================
+
+# Das Server-Badge aus dem Resourcepack: Zeichen U+E010 -> server.png.
+# Das "&f" davor ist wichtig, damit die Textur nicht eingefaerbt wird.
+badge: "&f "
+
+# Bei jedem ausgeloesten Wort.
+# {player} = wer es gesagt hat, {word} = das Wort aus der Liste
+word: "{badge}&a{player} &7hat &a„{word}“ &7gesagt&8."
+
+# Zusatz bei "Chaos". {words} = die drei zufaelligen Woerter (gruen, z.B. "A, B und C")
+chaos: "{badge}&7Chaos löst {words} &7aus&8."

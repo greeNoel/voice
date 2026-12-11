@@ -1,0 +1,9 @@
+name: Voice-Challenge
+version: 1.0.0
+main: de.example.voicechallenge.VoiceChallengePlugin
+api-version: '26.3'
+# voicechat        = Simple Voice Chat (liefert das Mikrofon-Audio)
+# Challenge-System = Timer: Die Woerter wirken nur, solange der Timer laeuft.
+depend: [ voicechat, Challenge-System ]
+authors: [ "generiert mit Claude" ]
+description: Was ihr ins Mikro sagt, passiert - Spracherkennung (Vosk) ueber Simple Voice Chat, aktiv solange der Challenge-Timer laeuft.

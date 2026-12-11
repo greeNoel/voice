@@ -1,0 +1,31 @@
+# ============================================================================
+#  Voice-Challenge - Einstellungen
+# ----------------------------------------------------------------------------
+#  Was ihr ins Mikro sagt (Simple Voice Chat), passiert im Spiel.
+#  Aktiv nur, solange der Timer vom Challenge-System laeuft:
+#  /timer start = los, /timer pause = Pause, /timer resume = weiter.
+#  Wirkt nur in der Spielwelt (inkl. Nether/End), nie in der Wartelobby.
+#  Das Sprachmodell gehoert nach plugins/Voice-Challenge/model/
+#  Nach Aenderungen: Server neu starten.
+# ============================================================================
+
+# Wen ein gesagtes Wort trifft:
+#   BOTH  = alle Spieler in der Challenge (Standard)
+#   SELF  = nur den Spieler, der das Wort gesagt hat
+#   OTHER = alle ausser dem Sprecher
+# Wetter, Uhrzeit und Spieltempo gelten immer einmal fuer alle.
+target: BOTH
+
+# Abklingzeit in Sekunden: Dasselbe Wort vom selben Spieler loest hoechstens
+# so oft aus. Mehrere verschiedene Woerter in einem Satz loesen alle aus.
+cooldown-seconds: 3
+
+# Ausgeschaltete Woerter (Gross-/Kleinschreibung egal), z.B.:
+# disabled-words: [ "Boss", "Drache", "tot" ]
+disabled-words: []
+
+# Erkannten Text ins Server-Log schreiben (zum Pruefen der Spracherkennung).
+debug-log: false
+
+# Woerter auch im Chat ausloesen - nur zum Testen ohne Mikro gedacht.
+chat-trigger: false
